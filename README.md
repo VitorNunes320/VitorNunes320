@@ -1,163 +1,97 @@
-<h1 align="center">Hey 👋 What's Up?</h1>
-
-###
+<h1 align="center">Vitor Nunes de Oliveira</h1>
 
 <div align="center">
   <a href="https://github.com/VitorNunes320">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F80ED&center=true&vCenter=true&width=850&lines=Fullstack+.NET+Developer;Backend%2C+APIs+and+Scalable+Systems;React+%2B+Angular+%2B+.NET+%2B+Cloud;Automation%2C+AI+Agents+and+Game+Development" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=850&lines=Full+Stack%2C+Back-end+%26+Front-end+Developer;C%23+%7C+.NET+%7C+ASP.NET+Core+%7C+Microservices;React+%7C+Angular+%7C+TypeScript;AWS+%7C+Azure+%7C+Docker+%7C+RabbitMQ+%7C+PostgreSQL" alt="Typing SVG" />
   </a>
 </div>
-
-###
-
-<h2 align="center">🚀 About Me</h2>
-
-<p align="center">
-  I'm <b>Vitor Nunes de Oliveira</b>, a <b>Fullstack .NET Developer</b> with over <b>5 years of experience</b> building APIs, internal systems, integrations, automations and scalable web applications.
-  <br/><br/>
-  My main focus is backend development with <b>C#</b>, <b>.NET</b>, <b>ASP.NET Core</b>, RESTful APIs, microservices and software architecture.
-  I also work with frontend technologies such as <b>React</b>, <b>Angular</b>, <b>TypeScript</b> and modern web tooling.
-</p>
-
-###
-
-<h2 align="center">🛠 Tech Stack</h2>
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=cs" height="60" alt="csharp logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="60" alt="dotnet logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="60" alt="javascript logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="60" alt="react logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=angular" height="60" alt="angular logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="60" alt="nodejs logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=mysql" height="60" alt="mysql logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="60" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="60" alt="docker logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="aws logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=azure" height="60" alt="azure logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="60" alt="git logo" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=powershell" height="60" alt="powershell logo" />
-</div>
-
-###
-
-<h2 align="center">💼 What I Work With</h2>
-
-<div align="center">
-
-| Focus | Experience |
-| :--- | :--- |
-| **APIs & Backend Systems** | RESTful APIs, ASP.NET Core, microservices, workers, integrations and scalable backend services. |
-| **Software Architecture** | DDD, hexagonal architecture, clean separation of responsibilities and maintainable system design. |
-| **ERP & Business Systems** | Internal systems, legacy migrations, ERP workflows, financial/logistics modules and process automation. |
-| **Payments & Integrations** | Payment providers, webhooks, external APIs, CNAB files and third-party service integrations. |
-| **Cloud & Infrastructure** | Deployments using AWS, Azure, Docker, ECS, ECR, RDS, CloudFront and CI/CD pipelines. |
-| **AI-assisted Development** | Practical use of AI agents such as Claude, Codex and Antigravity for documentation, implementation planning, code review and test scenarios. |
-
-</div>
-
-###
-
-<h2 align="center">🎮 Personal Projects & Interests</h2>
-
-<p align="center">
-  Outside of professional work, I enjoy building tools, automations and game-related systems.
-  <br/><br/>
-  I'm currently involved in projects related to <b>MMORPG development</b>, <b>OTClient/TFS systems</b>, <b>asset protection</b>, <b>game analyzers</b>, <b>pixel-art tools</b> and experimental systems for game servers.
-</p>
-
-<div align="center">
-
-| Area | Details |
-| :--- | :--- |
-| **Game Development** | MMO systems, RPG mechanics, inventory systems, creature behavior, mining systems and balance tools. |
-| **OTClient / TFS** | Client/server architecture, resource loading, encryption experiments and tooling around Tibia-like systems. |
-| **Automation** | Tampermonkey, Selenium, Python scripts and workflow automation for repetitive business processes. |
-| **Infrastructure** | Linux servers, Docker, VPS management, Minecraft servers, monitoring and service troubleshooting. |
-
-</div>
-
-###
-
-<h2 align="center">📌 Currently Improving</h2>
-
-<div align="center">
-
-| Topic | Goal |
-| :--- | :--- |
-| **English** | Improving fluency, especially grammar, auxiliaries and professional communication. |
-| **System Design** | Designing cleaner, faster and more scalable backend architectures. |
-| **Python APIs** | Exploring professional FastAPI architectures with SQLAlchemy, Pydantic and modern API patterns. |
-| **AI Workflows** | Using AI agents more effectively for coding, testing, documentation and software planning. |
-
-</div>
-
-###
-
-<h2 align="center">🌐 Connect With Me</h2>
 
 <div align="center">
   <a href="https://www.linkedin.com/in/vitornunesoliveira" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="26" alt="LinkedIn" />
   </a>
-  <a href="mailto:vitornunes320wtk@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo" />
+  <a href="mailto:v.nunes.oliveira@outlook.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Email&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="26" alt="Email" />
   </a>
-  <a href="https://github.com/VitorNunes320" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="github logo" />
+  <a href="https://ryudophoenix.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Ryudo+Phoenix+Hub&logo=cloudflare&label=&color=F38020&logoColor=white&labelColor=&style=for-the-badge" height="26" alt="Ryudo Phoenix Hub" />
   </a>
 </div>
 
-###
+---
 
-<h2 align="center">📊 GitHub Stats</h2>
+## About Me
+
+Full Stack, Back-end, and Front-end Developer with 5 years of experience in software consulting, growing from intern to mid-level developer building REST APIs, microservices, and web applications in **C#/.NET**, **Angular**, **React**, and **TypeScript**.
+
+I work across the full delivery lifecycle: software architecture (DDD, hexagonal architecture), relational databases, asynchronous messaging with RabbitMQ, payment integrations, legacy modernization, and cloud deployments on AWS and Microsoft Azure.
+
+- Based in Sao Paulo, Brazil (open to remote roles as Full Stack, Back-end, or Front-end Developer).
+- Education: Technology Degree in Systems Analysis and Development at IFSP (2020 - 2025).
+
+---
+
+## Experience Highlights
+
+**Evo Systems** (Software Consulting) | Full Stack Developer (Intern -> Junior -> Mid-level) | May 2021 - Jun 2026
+
+| Area | Key Deliveries | Stack |
+| :--- | :--- | :--- |
+| **International Tech Lead** | Stepped in as technical lead on an at-risk project for a client in Portugal, leading requirements, prioritization, and deliveries through closure (including solo ownership after team downsizing). | Alfresco, BPMN, XML, JavaScript, React |
+| **Microservices Rewrite** | Rewrote a healthcare pricing and proposals back-end from Node.js to 6 microservices with asynchronous messaging, hexagonal architecture, DDD, and automated tests, replacing the legacy system. | .NET 6, Angular, PostgreSQL, RabbitMQ, xUnit, Docker |
+| **ERP Modernization** | Migrated 9 modules of a legacy Delphi ERP (pickups, invoices, labels, barcode scanning, printing) into production for a logistics company. | .NET 7, Angular, PostgreSQL |
+| **AWS Cloud Infrastructure** | Sole owner of the AWS infrastructure (ECS, ECR, RDS, CloudFront, DNS, networking) plus web app and local worker for an Inmetro certification automation system. | .NET 8, Angular, PostgreSQL, Docker, AWS |
+| **Financial & Payments** | Built payment gateway integrations (webhooks, refunds, chargebacks, splits), CNAB file generation, and multi-tenant email orchestration pipelines. | .NET 6/8, Angular, PostgreSQL, SQL Server, Azure DevOps, NUnit |
+| **Quality & Automation** | Code reviews, SonarQube security/code-smell fixes, Python/Selenium process automations, and AI-assisted development workflows (Claude, Codex). | SonarQube, Python, Selenium, CI/CD |
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[Ryudo Phoenix Hub](https://ryudophoenix.com)** | Production community platform (~1,600 monthly visits on Cloudflare Web Analytics) with quest guides, item/creature databases, damage simulator, admin panel, JWT + refresh tokens, RBAC with caching, and Twitch/Kick/PokeAPI integrations on a Linux VPS. | .NET 10, EF Core, PostgreSQL, React, TypeScript, Cloudflare R2 |
+| **[PulseRelay](https://github.com/VitorNunes320/pulse-relay)** | Multi-tenant notification and event orchestration hub with EF Core tenant query filters, idempotent ingestion, transactional outbox, RabbitMQ retries/DLQ, HMAC-SHA256 webhooks, rate limiting, and React dashboard. | .NET 10, React, TypeScript, RabbitMQ, PostgreSQL, Docker, xUnit, GitHub Actions |
+| **[Academic Portal](https://github.com/VitorNunes320/academic-portal)** | Full-stack academic management portal with Flyway migrations, JWT role-based access control, and containerized setup. | Java 21, Spring Boot 3, Angular 18, PostgreSQL, Docker |
+
+---
+
+## Tech Stack
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=VitorNunes320&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=VitorNunes320&show_icons=true&theme=dracula&hide_border=false&border_radius=5&count_private=true" height="150" alt="stats graph" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,angular,nodejs,py,postgres,mysql,rabbitmq,docker,aws,azure,git,linux,cloudflare" alt="Tech Stack Icons" />
 </div>
 
-###
+<br/>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Back-end** | C#, .NET (5 to 10), ASP.NET Core, Entity Framework Core, REST APIs, Microservices, Hexagonal Architecture, DDD, Node.js, Python |
+| **Front-end** | React, Angular, TypeScript, JavaScript, HTML5, CSS, Tailwind CSS |
+| **Data & Messaging** | PostgreSQL, SQL Server, MySQL, Oracle Database, RabbitMQ |
+| **Cloud & DevOps** | AWS (ECS, ECR, RDS, CloudFront), Microsoft Azure, Azure DevOps, GitHub Actions, CI/CD, Docker, Linux, Cloudflare, Git |
+| **Testing & Quality** | xUnit, NUnit, Vitest, Unit & Integration Testing, SonarQube, Selenium |
+
+---
+
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VitorNunes320&layout=compact&theme=dracula&hide_border=false&border_radius=5&v=2" height="150" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=VitorNunes320&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="GitHub Streak" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=VitorNunes320&show_icons=true&theme=dracula&hide_border=false&border_radius=5&count_private=true" height="150" alt="GitHub Stats" />
 </div>
-
-###
-
-<h2 align="center">🏆 GitHub Trophies</h2>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=VitorNunes320&theme=dracula&no-frame=false&no-bg=false&margin-w=4" height="150" alt="trophy graph" />
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VitorNunes320&layout=compact&theme=dracula&hide_border=false&border_radius=5&v=2" height="150" alt="Top Languages" />
 </div>
 
-###
-
-<h2 align="center">🟡 Contribution Graph</h2>
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VitorNunes320/VitorNunes320/output/pacman-contribution-graph-dark.svg?v=1">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VitorNunes320/VitorNunes320/output/pacman-contribution-graph.svg?v=1">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/VitorNunes320/VitorNunes320/output/pacman-contribution-graph.svg?v=1">
+  <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/VitorNunes320/VitorNunes320/output/pacman-contribution-graph.svg?v=1">
 </picture>
-
-###
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=VitorNunes320&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
