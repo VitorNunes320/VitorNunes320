@@ -78,11 +78,6 @@ I work across the full delivery lifecycle: software architecture (DDD, hexagonal
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=VitorNunes320&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="GitHub Streak" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=VitorNunes320&show_icons=true&theme=dracula&hide_border=false&border_radius=5&count_private=true" height="150" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VitorNunes320&layout=compact&theme=dracula&hide_border=false&border_radius=5&v=2" height="150" alt="Top Languages" />
 </div>
 
 <br/>
